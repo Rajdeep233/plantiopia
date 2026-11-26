@@ -1,0 +1,6 @@
+flask>=3.0
+numpy
+pillow
+opencv-python-headless
+# Optional (only needed for the real trained CNN model):
+# tensorflow>=2.15
